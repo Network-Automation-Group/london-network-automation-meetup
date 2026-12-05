@@ -10,7 +10,7 @@ This is a Hugo static site for the London Network Automation Meetup (LNAM) using
 
 - Live URL: <https://networkautomation.group/>
 - Sessionize ID: `veiahmfo` (configured in hugo.yaml)
-- Hugo version: 0.128.0 (extended)
+- Hugo version: 0.170.0 (extended)
 
 ## Commands
 
@@ -97,7 +97,7 @@ See `themes/event/hugo.yaml` for all available configuration options and their d
 
 - **GitHub Actions**: `.github/workflows/hugo.yml` deploys to GitHub Pages
 - **Build triggers**: Push to main branch, manual workflow dispatch
-- **Hugo version**: Pinned to v0.128.0 (extended version) in CI
+- **Hugo version**: Pinned to v0.170.0 (extended version) in CI
 - **Automatic rebuilds**: Consider scheduling rebuilds to sync latest Sessionize changes
 
 ## Important Notes

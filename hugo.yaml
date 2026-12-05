@@ -114,7 +114,7 @@ params:
       # Sponsors are grouped by tier on the home and sponsors pages, in the order of sponsorTiers.
       sponsorTiers:
         - id: gold
-          name: Gold sponsor
+          name: Gold sponsors
         - id: silver
           name: Silver sponsors
       sponsors:
@@ -122,6 +122,14 @@ params:
           url: https://www.infoblox.com/
           name: Infoblox
           tier: gold
+        - logo: megaport.png
+          url: https://www.megaport.com/
+          name: Megaport
+          tier: gold
+        - logo: arista.svg
+          url: https://www.arista.com/
+          name: Arista
+          tier: silver
         - logo: itential.png
           url: https://www.itential.com/?utm_source=london-na-meetup&utm_medium=event
           name: Itential
