@@ -129,7 +129,7 @@ params:
         - logo: arista.svg
           url: https://www.arista.com/
           name: Arista
-          tier: silver
+          tier: gold
         - logo: itential.png
           url: https://www.itential.com/?utm_source=london-na-meetup&utm_medium=event
           name: Itential
