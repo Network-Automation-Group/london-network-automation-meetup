@@ -143,11 +143,11 @@ params:
           tier: silver
       organizers: pete-crocker
       colors:
-          primaryLighter: '#2F6FC8'
-          primary: '#004FB2'
-          primaryDarker: '#003C88'
+          primaryLighter: '#2F6291'
+          primary: '#003260'
+          primaryDarker: '#001F3D'
           primaryDarkest: '#0B1220'
           secondary: '#F5F7FA'
           secondaryDarker: '#5B6472'
-          track: '#004FB2'
+          track: '#003260'
           shadow: '#0B12201F'

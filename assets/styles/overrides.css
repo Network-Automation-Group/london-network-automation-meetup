@@ -136,7 +136,7 @@
 
 :root .lnam-hero {
     background-color: #ffffff;
-    background-image: radial-gradient(circle, #004fb226 1px, transparent 1px);
+    background-image: radial-gradient(circle, #00326026 1px, transparent 1px);
     background-size: 22px 22px;
     border-bottom: 1px solid var(--lnam-border);
 }
