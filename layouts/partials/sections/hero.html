@@ -6,9 +6,7 @@
 <div class="section-container lnam-hero">
     <section class="section lnam-hero__content">
         {{- with resources.Get $event.images.logo }}
-            {{- with .Resize "720x webp" }}
-                <img class="lnam-hero__logo" src="{{ .RelPermalink }}" width="360" height="360" alt="{{ $event.title }} logo" />
-            {{- end }}
+            <img class="lnam-hero__logo" src="{{ .RelPermalink }}" width="360" height="360" alt="{{ $event.title }} logo" />
         {{- end }}
 
         <div class="lnam-hero__text">

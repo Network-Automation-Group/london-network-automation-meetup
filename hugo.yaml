@@ -109,7 +109,10 @@ params:
         linkedinUrl: https://www.linkedin.com/company/london-network-automation-meetup/
       favicon: favicon.ico
       images:
-        logo: logos/lnam.png
+        # Full logo with the LNAM wordmark (home page hero)
+        logo: logos/lnam.svg
+        # Raven only, for small sizes (header, sidebar, footer)
+        logoMark: logos/lnam-mark.svg
         location: images/location.jpg
       # Sponsors are grouped by tier on the home and sponsors pages, in the order of sponsorTiers.
       sponsorTiers:
@@ -140,11 +143,11 @@ params:
           tier: silver
       organizers: pete-crocker
       colors:
-          primaryLighter: '#2F6FC8'
-          primary: '#004FB2'
-          primaryDarker: '#003C88'
+          primaryLighter: '#2F6291'
+          primary: '#003260'
+          primaryDarker: '#001F3D'
           primaryDarkest: '#0B1220'
           secondary: '#F5F7FA'
           secondaryDarker: '#5B6472'
-          track: '#004FB2'
+          track: '#003260'
           shadow: '#0B12201F'
