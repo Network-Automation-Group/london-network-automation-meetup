@@ -24,9 +24,9 @@
 
 :root .lnam-eyebrow {
     margin: 0 0 0.75rem;
-    font-family: var(--font-mono);
-    font-size: 0.8125rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 0.9375rem;
+    font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--color-primary);
@@ -47,14 +47,14 @@
 }
 
 :root .heading--2 {
-    font-size: 2rem;
+    font-size: 2.5rem;
     line-height: 1.2;
 }
 
 :root .lnam-text-link {
-    font-family: var(--font-mono);
-    font-size: 0.9375rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
     color: var(--color-primary);
     text-decoration: none;
 }
@@ -98,9 +98,9 @@
     display: inline-flex;
     align-items: center;
     gap: 0.625rem;
-    font-family: var(--font-mono);
-    font-weight: 500;
-    font-size: 1.0625rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.375rem;
     color: var(--color-primary-darkest);
 }
 
@@ -157,18 +157,18 @@
 
 :root .lnam-hero__title {
     margin: 0 0 1.25rem;
-    font-family: var(--font-mono);
-    font-weight: 500;
-    font-size: clamp(2.25rem, 4.6vw, 3.5rem);
-    line-height: 1.08;
-    letter-spacing: -0.03em;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(2.75rem, 6vw, 4.75rem);
+    line-height: 1;
+    letter-spacing: 0;
 }
 
 :root .lnam-hero__meta {
     margin: 0 0 0.5rem;
-    font-family: var(--font-mono);
-    font-size: 1.0625rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 1.3125rem;
+    font-weight: 600;
 }
 
 :root .lnam-hero__meta a {
@@ -188,8 +188,8 @@
 
 :root .lnam-hero__stats {
     margin: 0 0 1.5rem;
-    font-family: var(--font-mono);
-    font-size: 0.9375rem;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
     color: var(--lnam-muted);
 }
 
@@ -212,7 +212,7 @@
     padding: 0.875rem 1.5rem;
 }
 
-/* Countdown: monospaced digits on a thin outline */
+/* Countdown: tabular digits on a thin outline */
 
 :root .lnam-hero .counter {
     background: #ffffff;
@@ -230,16 +230,16 @@
 }
 
 :root .lnam-hero .counter__value {
-    font-family: var(--font-mono);
-    font-size: 1.625rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 600;
     font-variant-numeric: tabular-nums;
     color: var(--color-primary-darkest);
 }
 
 :root .lnam-hero .counter__label {
-    font-family: var(--font-mono);
-    font-size: 0.6875rem;
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--lnam-muted);
@@ -263,8 +263,9 @@
 }
 
 :root .lnam-agenda__time {
-    font-family: var(--font-mono);
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
     color: var(--color-primary);
 }
 
@@ -323,9 +324,9 @@
     align-items: center;
     gap: 0.5rem;
     margin: 0 0 1.25rem;
-    font-family: var(--font-mono);
-    font-size: 0.8125rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 0.9375rem;
+    font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--color-primary-darkest);
@@ -430,9 +431,9 @@
 
 :root .lnam-past__date {
     margin: 0 0 1rem;
-    font-family: var(--font-mono);
-    font-size: 1rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
     color: var(--color-primary);
 }
 
@@ -561,7 +562,7 @@
 }
 
 :root .speaker-card .heading {
-    font-size: 1.125rem;
+    font-size: 1.375rem;
 }
 
 /* Footer */
@@ -580,9 +581,9 @@
     display: inline-flex;
     align-items: center;
     gap: 0.625rem;
-    font-family: var(--font-mono);
-    font-size: 0.9375rem;
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
     color: var(--color-primary-darkest);
     text-decoration: none;
 }
@@ -642,7 +643,7 @@
 
 @media (width <= 576px) {
     :root .heading--2 {
-        font-size: 1.625rem;
+        font-size: 2rem;
     }
 
     :root .lnam-agenda__item {

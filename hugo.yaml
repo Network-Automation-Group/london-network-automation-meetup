@@ -109,7 +109,10 @@ params:
         linkedinUrl: https://www.linkedin.com/company/london-network-automation-meetup/
       favicon: favicon.ico
       images:
-        logo: logos/lnam.png
+        # Full logo with the LNAM wordmark (home page hero)
+        logo: logos/lnam.svg
+        # Raven only, for small sizes (header, sidebar, footer)
+        logoMark: logos/lnam-mark.svg
         location: images/location.jpg
       # Sponsors are grouped by tier on the home and sponsors pages, in the order of sponsorTiers.
       sponsorTiers:
